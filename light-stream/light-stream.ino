@@ -36,13 +36,7 @@ void setup() {
 }
 
 void loop() {
-  stream(0x33F6FF); // Lighter blue
-  stream(0x33B5FF);
-  stream(0x33DDFF);
-  stream(0x33D1FF);
-  stream(0x33CAFF);
-  stream(0x33C1FF);
-  stream(0x3341FF);
+  stream(0x3341FF); // Lighter blue
   stream(0x334EFF);
   stream(0x3351FF);
   stream(0x336EFF); // Darker blue
